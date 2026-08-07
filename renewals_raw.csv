@@ -1,0 +1,35 @@
+record_id,customer_id,domain,service,billing_cycle_months,amount,registered_on,renews_on,status,contact_email
+R001,C001,https://www.Example.com/,Domain,12,"PKR 1,200",01/03/2025,01/09/2026,active,alice@example.com
+R002,C002,www.demo.pk,VPS,1,"Rs. 8,500",15/02/2026,15/08/2026,active,bob@example.com
+R003,C003,example.org,SSL,12,"2,500 PKR",2025-03-10,2026-09-10,active,carol@example.com
+R004,C004,https://www.shop.pk/,Domain,12,"PKR 3,000",12/25/2025,12/25/2026,active,dave@example.com
+R005,C005,portal.pk/path,VPS,3,"(4,500)",25/05/2026,25/08/2026,active,eve@example.com
+R006,C006,WWW.TEST.PK,SSL,6,"PKR 1,800",2026-02-28,2026-08-28,active,frank@example.com
+R007,C007,test-site.pk/,Domain,12,PKR 1500,31/01/2026,31/08/2026,active,grace@example.com
+R008,C008,https://example.net,VPS,1,USD 25,2026-07-01,2026-08-01,active,henry@example.com
+R009,C009,mydomain.pk,Domain,12,,2025-09-02,2026-09-02,active,ida@example.com
+R010,C010,https://www.cancelled.pk,Domain,12,"PKR 2,000",2025-08-03,2026-08-03,cancelled,jane@example.com
+R011,C011,suspended.pk,VPS,1,"PKR 7,000",2026-07-03,2026-08-03,suspended,kate@example.com
+R012,C012,dup.pk,Domain,12,"PKR 2,000",03/04/2025,03/04/2026,active,li@example.com
+R013,C012,https://www.dup.pk/,Domain,12,"PKR 2,000",03/04/2025,03/04/2026,active,li@example.com
+R014,C013,conflict.pk,Domain,12,"PKR 2,000",2025-09-01,2026-09-01,active,max@example.com
+R015,C013,www.conflict.pk,Domain,12,"PKR 2,500",2025-09-01,2026-09-01,active,max@example.com
+R016,C014,bad-date.pk,Domain,12,"PKR 1,100",31/02/2026,31/08/2026,active,nora@example.com
+R017,C015,ambiguous.pk,Domain,12,"PKR 1,300",05/06/2025,05/08/2026,active,omar@example.com
+R018,C016,us-format.pk,Domain,12,"PKR 1,400",06/15/2025,06/15/2026,active,peter@example.com
+R019,C017,future.pk,VPS,1,"PKR 9,000",2026-07-20,2026-09-20,active,quinn@example.com
+R020,C018,past.pk,Domain,12,"PKR 1,000",2024-01-01,2025-01-01,expired,rachel@example.com
+R021,C019,messy-domain.pk ,Domain,12,"PKR 1,600",2025/09/03,2026/09/03,active,sam@example.com
+R022,C020,https://WWW.MESSY.PK/,Domain,12,"PKR 1,600",03-09-2025,03-09-2026,active,tom@example.com
+R023,C021,no-email.pk,Domain,12,"PKR 1,700",2025-10-01,2026-08-10,active,
+R024,C022,bad-email.pk,Domain,12,"PKR 1,800",2025-10-02,2026-08-11,active,not-an-email
+R025,C023,zero.pk,Domain,12,PKR 0,2025-10-03,2026-08-12,active,zero@example.com
+R026,C024,negative.pk,Domain,12,-PKR 500,2025-10-04,2026-08-13,active,neg@example.com
+R027,C025,spaces.pk,Domain,12," PKR 2,100 ",2025-10-05,2026-08-14,active,space@example.com
+R028,C026,comma.pk,Domain,12,"PKR 10,500.00",2025-10-06,2026-08-15,active,comma@example.com
+R029,C027,parentheses.pk,Domain,12,(PKR 750),2025-10-07,2026-08-16,active,paren@example.com
+R030,C028,relative-date.pk,Domain,12,"PKR 1,900",2025-10-08,2026-08-17,active,relative@example.com
+R031,C029,service-missing.pk,,12,"PKR 2,000",2025-10-09,2026-08-18,active,missing@example.com
+R032,C030,cycle-bad.pk,Domain,abc,"PKR 2,100",2025-10-10,2026-08-19,active,cycle@example.com
+R033,C031,duplicate-lower.pk,Domain,12,"PKR 2,200",2025-10-11,2026-08-20,active,dup2@example.com
+R034,C031,DUPLICATE-LOWER.PK/,Domain,12,"PKR 2,200",2025-10-11,2026-08-20,active,dup2@example.com

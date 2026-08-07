@@ -1,0 +1,25 @@
+record_id,field,raw_value,problem,action_taken
+R001,registered_on,01/03/2025,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R001,renews_on,01/09/2026,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R002,amount,"Rs. 8,500",invalid amount,row dropped
+R005,amount,"(4,500)",negative amount,flagged for review
+R008,amount,USD 25,non-PKR currency,row dropped
+R009,amount,,blank amount,flagged for review
+R012,registered_on,03/04/2025,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R012,renews_on,03/04/2026,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R013,registered_on,03/04/2025,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R013,renews_on,03/04/2026,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R013,amount,"PKR 2,000",duplicate record has conflicting amount,merged into R012; kept first amount 2E+3
+R015,amount,"PKR 2,500",duplicate record has conflicting amount,merged into R014; kept first amount 2E+3
+R016,registered_on,31/02/2026,impossible date,row dropped
+R017,registered_on,05/06/2025,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R017,renews_on,05/08/2026,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R022,registered_on,03-09-2025,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R022,renews_on,03-09-2026,ambiguous date interpreted as DD/MM/YYYY,interpreted as DD/MM/YYYY
+R023,contact_email,,missing or invalid email,retained with blank contact_email
+R024,contact_email,not-an-email,missing or invalid email,retained as flagged
+R026,amount,-PKR 500,negative amount,flagged for review
+R029,amount,(PKR 750),negative amount,flagged for review
+R031,service,,missing service,row dropped
+R032,billing_cycle_months,abc,invalid billing cycle,row dropped
+R034,amount,"PKR 2,200",duplicate record has conflicting amount,merged into R033; kept first amount 2.2E+3

@@ -1,0 +1,27 @@
+record_id,customer_id,canonical domain,service,billing_cycle_months,amount_pkr,registered_on,renews_on,status,contact_email
+R001,C001,example.com,domain,12,1.2E+3,2025-03-01,2026-09-01,active,alice@example.com
+R003,C003,example.org,ssl,12,2.5E+3,2025-03-10,2026-09-10,active,carol@example.com
+R004,C004,shop.pk,domain,12,3E+3,2025-12-25,2026-12-25,active,dave@example.com
+R005,C005,portal.pk,vps,3,-4.5E+3,2026-05-25,2026-08-25,flagged,eve@example.com
+R006,C006,test.pk,ssl,6,1.8E+3,2026-02-28,2026-08-28,active,frank@example.com
+R007,C007,test-site.pk,domain,12,1.5E+3,2026-01-31,2026-08-31,active,grace@example.com
+R009,C009,mydomain.pk,domain,12,,2025-09-02,2026-09-02,flagged,ida@example.com
+R010,C010,cancelled.pk,domain,12,2E+3,2025-08-03,2026-08-03,cancelled,jane@example.com
+R011,C011,suspended.pk,vps,1,7E+3,2026-07-03,2026-08-03,suspended,kate@example.com
+R012,C012,dup.pk,domain,12,2E+3,2025-04-03,2026-04-03,active,li@example.com
+R014,C013,conflict.pk,domain,12,2E+3,2025-09-01,2026-09-01,active,max@example.com
+R017,C015,ambiguous.pk,domain,12,1.3E+3,2025-06-05,2026-08-05,active,omar@example.com
+R018,C016,us-format.pk,domain,12,1.4E+3,2025-06-15,2026-06-15,active,peter@example.com
+R019,C017,future.pk,vps,1,9E+3,2026-07-20,2026-09-20,active,quinn@example.com
+R020,C018,past.pk,domain,12,1E+3,2024-01-01,2025-01-01,expired,rachel@example.com
+R021,C019,messy-domain.pk,domain,12,1.6E+3,2025-09-03,2026-09-03,active,sam@example.com
+R022,C020,messy.pk,domain,12,1.6E+3,2025-09-03,2026-09-03,active,tom@example.com
+R023,C021,no-email.pk,domain,12,1.7E+3,2025-10-01,2026-08-10,active,
+R024,C022,bad-email.pk,domain,12,1.8E+3,2025-10-02,2026-08-11,flagged,
+R025,C023,zero.pk,domain,12,0,2025-10-03,2026-08-12,active,zero@example.com
+R026,C024,negative.pk,domain,12,-5E+2,2025-10-04,2026-08-13,flagged,neg@example.com
+R027,C025,spaces.pk,domain,12,2.1E+3,2025-10-05,2026-08-14,active,space@example.com
+R028,C026,comma.pk,domain,12,1.05E+4,2025-10-06,2026-08-15,active,comma@example.com
+R029,C027,parentheses.pk,domain,12,-7.5E+2,2025-10-07,2026-08-16,flagged,paren@example.com
+R030,C028,relative-date.pk,domain,12,1.9E+3,2025-10-08,2026-08-17,active,relative@example.com
+R033,C031,duplicate-lower.pk,domain,12,2.2E+3,2025-10-11,2026-08-20,active,dup2@example.com
